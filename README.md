@@ -1,5 +1,7 @@
 # Local SQL Injection Lab — proje üreticisi
 
+**Proje sahibi ve geliştirici: Ergin Kaplan** · [GitHub @eerrgin](https://github.com/eerrgin) · [Kişisel profil](https://eerrgin.github.io/ergin-kaplan/)
+
 Bu depo, yalnızca yerel ve yapay örneklerden oluşan bir SQL injection eğitim laboratuvarı ve ZIP paketi üretir. Gerçek site veya uzak hedef taramaz.
 
 ## Gereksinim
